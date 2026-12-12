@@ -1,0 +1,6 @@
+{
+  "name": "Untungin",
+  "description": "Platform Business Intelligence dan pendukung keputusan finansial untuk UMKM Food & Beverage Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
